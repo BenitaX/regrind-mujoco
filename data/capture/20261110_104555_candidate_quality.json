@@ -1,0 +1,116 @@
+{
+  "hand_source": "/home/benitax/lidarlab/regrind-mujoco/data/capture/20261110_104555_hand_full.npz",
+  "pen_source": "/home/benitax/lidarlab/regrind-mujoco/data/capture/20261110_104555_pen_full.npz",
+  "frames": 1451,
+  "rejected_hand_background_samples": 819,
+  "interpolated_hand_samples": 733,
+  "interpolated_pen_frames": 23,
+  "complete_frames_in_selection": 34,
+  "settings": {
+    "hand": "data/capture/20261110_104555_hand_full.npz",
+    "pen": "data/capture/20261110_104555_pen_full.npz",
+    "out_prefix": "data/capture/20261110_104555_candidate",
+    "max_gap_s": 0.2,
+    "max_bridge_m": 0.04,
+    "hand_depth_band_m": 0.1,
+    "min_demo_s": 2.0,
+    "start_s": 0.0,
+    "end_s": null,
+    "world_from_camera": null
+  },
+  "coordinate_frame": "Color",
+  "world_from_camera": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "wrist_orientation": "uncalibrated palm proxy (xyzw), not fitted MANO orientation",
+  "warning": "Candidate only. Surface-depth landmarks and interpolated values require 3D review. Fixed wrist, table frame, object geometry and robot mapping remain to be validated.",
+  "candidate_intervals": [
+    {
+      "start_frame": 282,
+      "end_frame_inclusive": 292,
+      "start_s": 9.407457,
+      "end_s": 9.7405513,
+      "duration_s": 0.33309429999999907
+    },
+    {
+      "start_frame": 174,
+      "end_frame_inclusive": 182,
+      "start_s": 5.8040536,
+      "end_s": 6.0719289,
+      "duration_s": 0.26787530000000004
+    },
+    {
+      "start_frame": 245,
+      "end_frame_inclusive": 249,
+      "start_s": 8.1727985,
+      "end_s": 8.3059363,
+      "duration_s": 0.13313780000000008
+    },
+    {
+      "start_frame": 301,
+      "end_frame_inclusive": 303,
+      "start_s": 10.0405111,
+      "end_s": 10.1072082,
+      "duration_s": 0.06669710000000073
+    },
+    {
+      "start_frame": 319,
+      "end_frame_inclusive": 320,
+      "start_s": 10.6416842,
+      "end_s": 10.6741975,
+      "duration_s": 0.032513299999999745
+    },
+    {
+      "start_frame": 254,
+      "end_frame_inclusive": 254,
+      "start_s": 8.4729341,
+      "end_s": 8.4729341,
+      "duration_s": 0.0
+    },
+    {
+      "start_frame": 256,
+      "end_frame_inclusive": 256,
+      "start_s": 8.5400658,
+      "end_s": 8.5400658,
+      "duration_s": 0.0
+    },
+    {
+      "start_frame": 311,
+      "end_frame_inclusive": 311,
+      "start_s": 10.3744916,
+      "end_s": 10.3744916,
+      "duration_s": 0.0
+    },
+    {
+      "start_frame": 365,
+      "end_frame_inclusive": 365,
+      "start_s": 12.175281,
+      "end_s": 12.175281,
+      "duration_s": 0.0
+    }
+  ],
+  "hdf5_exported": false
+}

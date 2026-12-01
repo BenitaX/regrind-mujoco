@@ -1,0 +1,193 @@
+{
+  "hand_source": "/home/benitax/lidarlab/regrind-mujoco/data/capture/hand_full.npz",
+  "pen_source": "/home/benitax/lidarlab/regrind-mujoco/data/capture/pen_full.npz",
+  "frames": 934,
+  "rejected_hand_background_samples": 783,
+  "interpolated_hand_samples": 1280,
+  "interpolated_pen_frames": 50,
+  "complete_frames_in_selection": 92,
+  "settings": {
+    "hand": "data/capture/hand_full.npz",
+    "pen": "data/capture/pen_full.npz",
+    "out_prefix": "data/capture/first_candidate",
+    "max_gap_s": 0.2,
+    "max_bridge_m": 0.04,
+    "hand_depth_band_m": 0.1,
+    "min_demo_s": 2.0,
+    "start_s": 0.0,
+    "end_s": null,
+    "world_from_camera": null
+  },
+  "coordinate_frame": "Color",
+  "world_from_camera": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "wrist_orientation": "uncalibrated palm proxy (xyzw), not fitted MANO orientation",
+  "warning": "Candidate only. Surface-depth landmarks and interpolated values require 3D review. Fixed wrist, table frame, object geometry and robot mapping remain to be validated.",
+  "candidate_intervals": [
+    {
+      "start_frame": 432,
+      "end_frame_inclusive": 457,
+      "start_s": 14.4106649,
+      "end_s": 15.2438405,
+      "duration_s": 0.8331755999999988
+    },
+    {
+      "start_frame": 346,
+      "end_frame_inclusive": 370,
+      "start_s": 11.5407297,
+      "end_s": 12.3414065,
+      "duration_s": 0.8006767999999997
+    },
+    {
+      "start_frame": 769,
+      "end_frame_inclusive": 773,
+      "start_s": 26.2182759,
+      "end_s": 26.3522213,
+      "duration_s": 0.13394540000000177
+    },
+    {
+      "start_frame": 379,
+      "end_frame_inclusive": 383,
+      "start_s": 12.6423864,
+      "end_s": 12.7758171,
+      "duration_s": 0.1334306999999999
+    },
+    {
+      "start_frame": 547,
+      "end_frame_inclusive": 550,
+      "start_s": 18.2456268,
+      "end_s": 18.3463371,
+      "duration_s": 0.10071029999999936
+    },
+    {
+      "start_frame": 487,
+      "end_frame_inclusive": 489,
+      "start_s": 16.2444005,
+      "end_s": 16.3125038,
+      "duration_s": 0.06810330000000064
+    },
+    {
+      "start_frame": 805,
+      "end_frame_inclusive": 807,
+      "start_s": 27.4197261,
+      "end_s": 27.4868046,
+      "duration_s": 0.06707850000000093
+    },
+    {
+      "start_frame": 814,
+      "end_frame_inclusive": 816,
+      "start_s": 27.719263,
+      "end_s": 27.7859533,
+      "duration_s": 0.06669029999999765
+    },
+    {
+      "start_frame": 705,
+      "end_frame_inclusive": 707,
+      "start_s": 23.5164267,
+      "end_s": 23.583067,
+      "duration_s": 0.06664029999999954
+    },
+    {
+      "start_frame": 425,
+      "end_frame_inclusive": 426,
+      "start_s": 14.1762695,
+      "end_s": 14.2103941,
+      "duration_s": 0.03412460000000017
+    },
+    {
+      "start_frame": 692,
+      "end_frame_inclusive": 693,
+      "start_s": 23.082576,
+      "end_s": 23.1162413,
+      "duration_s": 0.03366529999999912
+    },
+    {
+      "start_frame": 343,
+      "end_frame_inclusive": 344,
+      "start_s": 11.4406724,
+      "end_s": 11.4741284,
+      "duration_s": 0.033455999999999264
+    },
+    {
+      "start_frame": 222,
+      "end_frame_inclusive": 223,
+      "start_s": 7.4047684,
+      "end_s": 7.4382153,
+      "duration_s": 0.03344690000000039
+    },
+    {
+      "start_frame": 247,
+      "end_frame_inclusive": 247,
+      "start_s": 8.2390436,
+      "end_s": 8.2390436,
+      "duration_s": 0.0
+    },
+    {
+      "start_frame": 267,
+      "end_frame_inclusive": 267,
+      "start_s": 8.9057843,
+      "end_s": 8.9057843,
+      "duration_s": 0.0
+    },
+    {
+      "start_frame": 341,
+      "end_frame_inclusive": 341,
+      "start_s": 11.3741302,
+      "end_s": 11.3741302,
+      "duration_s": 0.0
+    },
+    {
+      "start_frame": 377,
+      "end_frame_inclusive": 377,
+      "start_s": 12.5756886,
+      "end_s": 12.5756886,
+      "duration_s": 0.0
+    },
+    {
+      "start_frame": 396,
+      "end_frame_inclusive": 396,
+      "start_s": 13.2091931,
+      "end_s": 13.2091931,
+      "duration_s": 0.0
+    },
+    {
+      "start_frame": 398,
+      "end_frame_inclusive": 398,
+      "start_s": 13.2760255,
+      "end_s": 13.2760255,
+      "duration_s": 0.0
+    },
+    {
+      "start_frame": 471,
+      "end_frame_inclusive": 471,
+      "start_s": 15.7108576,
+      "end_s": 15.7108576,
+      "duration_s": 0.0
+    }
+  ],
+  "hdf5_exported": false
+}

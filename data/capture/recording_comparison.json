@@ -1,0 +1,48 @@
+{
+  "settings": "Same right-hand extractor, depth radius 1, maximum synchronization difference 20 ms, depth range 0.1\u20133.0 m; no filtering or gap filling.",
+  "interpretation": "Availability does not establish accuracy. Steps above 5 cm are review candidates. Motion and viewpoint differ across recordings, so these rates are descriptive, not a controlled algorithm benchmark.",
+  "recordings": [
+    {
+      "recording": "20261110_104431",
+      "frames": 934,
+      "duration_s": 31.69,
+      "hand_detected_pct": 86.3,
+      "depth_coverage_when_detected_pct": 91.1,
+      "all_21_when_detected_pct": 22.7,
+      "large_step_pct_of_valid_pairs": 5.46,
+      "frames_with_large_step_pct_of_detected": 58.7,
+      "large_step_count": 802,
+      "valid_pair_count": 14699,
+      "median_step_cm": 0.2,
+      "p95_step_cm": 16.35
+    },
+    {
+      "recording": "20261110_104555",
+      "frames": 1451,
+      "duration_s": 48.37,
+      "hand_detected_pct": 30.5,
+      "depth_coverage_when_detected_pct": 84.4,
+      "all_21_when_detected_pct": 10.2,
+      "large_step_pct_of_valid_pairs": 9.53,
+      "frames_with_large_step_pct_of_detected": 70.9,
+      "large_step_count": 706,
+      "valid_pair_count": 7412,
+      "median_step_cm": 0.22,
+      "p95_step_cm": 25.43
+    },
+    {
+      "recording": "20261110_104805",
+      "frames": 751,
+      "duration_s": 25.02,
+      "hand_detected_pct": 100.0,
+      "depth_coverage_when_detected_pct": 89.7,
+      "all_21_when_detected_pct": 13.7,
+      "large_step_pct_of_valid_pairs": 7.57,
+      "frames_with_large_step_pct_of_detected": 74.6,
+      "large_step_count": 1019,
+      "valid_pair_count": 13459,
+      "median_step_cm": 0.23,
+      "p95_step_cm": 25.09
+    }
+  ]
+}

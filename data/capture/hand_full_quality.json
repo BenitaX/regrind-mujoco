@@ -1,0 +1,188 @@
+{
+  "frames": 934,
+  "duration_s": 31.6896452,
+  "hand_detection_percent": 86.29550321199143,
+  "landmarks_with_depth_percent": 78.65810135617416,
+  "frames_with_all_depth_percent": 19.593147751605997,
+  "median_frame_interval_ms": 33.3508000000009,
+  "longest_complete_run": {
+    "start_frame": 702,
+    "end_frame_inclusive": 713,
+    "frames": 12,
+    "start_s": 23.4161865,
+    "end_s": 23.7830738
+  },
+  "median_sync_difference_ms": 6.4306,
+  "jump_review_threshold_cm": 5.0,
+  "landmark_steps_above_threshold": 802,
+  "largest_steps_to_review": [
+    {
+      "frame": 243,
+      "time_s": 8.1054647,
+      "landmark": "middle joint 1",
+      "distance_cm": 51.28
+    },
+    {
+      "frame": 254,
+      "time_s": 8.472179,
+      "landmark": "index joint 1",
+      "distance_cm": 51.17
+    },
+    {
+      "frame": 253,
+      "time_s": 8.4387506,
+      "landmark": "index joint 1",
+      "distance_cm": 51.08
+    },
+    {
+      "frame": 259,
+      "time_s": 8.6389454,
+      "landmark": "index joint 1",
+      "distance_cm": 50.68
+    },
+    {
+      "frame": 102,
+      "time_s": 3.4023236,
+      "landmark": "little base",
+      "distance_cm": 50.52
+    },
+    {
+      "frame": 47,
+      "time_s": 1.5671995,
+      "landmark": "little base",
+      "distance_cm": 50.44
+    },
+    {
+      "frame": 103,
+      "time_s": 3.4358493,
+      "landmark": "little base",
+      "distance_cm": 50.42
+    },
+    {
+      "frame": 48,
+      "time_s": 1.6033313,
+      "landmark": "little base",
+      "distance_cm": 50.39
+    },
+    {
+      "frame": 76,
+      "time_s": 2.5343096,
+      "landmark": "little base",
+      "distance_cm": 50.31
+    },
+    {
+      "frame": 75,
+      "time_s": 2.5010775,
+      "landmark": "little base",
+      "distance_cm": 50.31
+    }
+  ],
+  "per_landmark": [
+    {
+      "name": "wrist",
+      "valid_percent": 80.41,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "thumb base",
+      "valid_percent": 81.91,
+      "longest_missing_frames": 105
+    },
+    {
+      "name": "thumb joint 1",
+      "valid_percent": 73.98,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "thumb joint 2",
+      "valid_percent": 75.91,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "thumb tip",
+      "valid_percent": 64.35,
+      "longest_missing_frames": 105
+    },
+    {
+      "name": "index base",
+      "valid_percent": 86.08,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "index joint 1",
+      "valid_percent": 82.76,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "index joint 2",
+      "valid_percent": 77.73,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "index tip",
+      "valid_percent": 60.6,
+      "longest_missing_frames": 109
+    },
+    {
+      "name": "middle base",
+      "valid_percent": 85.97,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "middle joint 1",
+      "valid_percent": 82.87,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "middle joint 2",
+      "valid_percent": 76.87,
+      "longest_missing_frames": 105
+    },
+    {
+      "name": "middle tip",
+      "valid_percent": 75.16,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "ring base",
+      "valid_percent": 82.55,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "ring joint 1",
+      "valid_percent": 77.52,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "ring joint 2",
+      "valid_percent": 78.59,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "ring tip",
+      "valid_percent": 79.44,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "little base",
+      "valid_percent": 85.22,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "little joint 1",
+      "valid_percent": 84.69,
+      "longest_missing_frames": 104
+    },
+    {
+      "name": "little joint 2",
+      "valid_percent": 81.26,
+      "longest_missing_frames": 105
+    },
+    {
+      "name": "little tip",
+      "valid_percent": 77.94,
+      "longest_missing_frames": 104
+    }
+  ],
+  "note": "Depth availability is not accuracy. Large steps are review candidates, not proof of tracking failure. No data were filled or removed."
+}

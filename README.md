@@ -4,6 +4,13 @@ Implementation of [A Minimalist Retargeting-Guided Reinforcement Learning Recipe
 
 ![Method overview](data/figures/method_overview.png)
 
+## Human demonstration capture project
+
+See [Project overview](PROJECT_OVERVIEW.md) for the research questions,
+completed capture and trajectory preparation work, current limitations, and
+planned robot experiments. Implementation details are in the
+[capture guide](scripts/capture/README.md).
+
 ## Installation
 
 ### Prerequisites
